@@ -43,7 +43,7 @@ VECTOR_URL = "https://drive.google.com/uc?id=1-oxrU8VD4veHCOyCCPBII_-UMmpNPoY8"
 # ---------- Download files safely ----------
 def download_file(url, output):
     if not os.path.exists(output):
-        gdown.download(url, output, quiet=False, fuzzy=True)
+        gdown.download(url, output, quiet=False)
 
 download_file(MODEL_URL, "movi_recomender.pkl")
 download_file(VECTOR_URL, "all_vector.pkl")
